@@ -30,6 +30,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`h-full ${typeFont.variable} ${displayFont.variable}`}>
+      <head>
+        <script defer src="/_vercel/insights/script.js" />
+      </head>
       <body className="h-full m-0 overflow-hidden">
         {/* Pantalla de carga: HTML puro, visible antes de que arranque React */}
         <div id="splash" aria-hidden>
